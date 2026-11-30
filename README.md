@@ -19,13 +19,8 @@ Here is the list of apps which I have configured:
 
 1. Bash
 
-2. Neovim
+2. tmux
 
-3. tmux
-
-4. Hypr ecosystem (Hyprland, hyprsunset)
-
-5. Waybar, waypaper
 
 ## About this repo
 
